@@ -56,7 +56,7 @@ Ex: Statut fiscal (Régime d'imposition, Exonérations), base Imposable (Montant
 #### c. Agrégats (Aggregates)
 Un agrégat est un ensemble cohérent d'entités et d'objets de valeur qui forment une unité logique. Il garantit l'intégrité des règles métier.
 
-Ex: - Dossier Fiscal (Regroupe les déclarations effectuées par le contribuable)
+Ex: Dossier Fiscal (Regroupe les déclarations effectuées par le contribuable)
 
 #### d. Repository pattern
 Les repositories sont des interfaces qui permettent d'accéder aux agrégats et aux entités de manière abstraite. Ils facilitent la récupération et la persistance des objets du domaine sans exposer les détails techniques de la base de données.
@@ -107,7 +107,7 @@ public class DéclarationRepository : IDéclarationRepository
 
 ```
 
-Pourquoi utiliser un repository en DDD:
+**Pourquoi utiliser un repository en DDD ?** 
 - **Séparation des préoccupations** : elle détache la logique métier de l'accès aux données, garantissant ainsi une conception plus propre.
 - **Accès centralisé** : toute la logique d'accès aux données est regroupée au même endroit, ce qui simplifie la maintenance.
 - **Testabilité **: facilite les tests unitaires en permettant de simuler l'accès aux données.
@@ -120,9 +120,13 @@ Pourquoi utiliser un repository en DDD:
 ### Conclusion
 Le **Domain-Driven Design (DDD)** offre une approche puissante pour concevoir des logiciels alignés sur les besoins métier. Grâce à cette méthodologie, la complexité des systèmes est mieux maîtrisée, favorisant une collaboration étroite entre les développeurs et les experts métier. En appliquant le DDD à des domaines comme la fiscalité, il devient possible de créer des modèles robustes pour gérer les **déclarations, liquidations et paiements fiscaux**. Cette approche améliore la **clarté, la maintenabilité et l’adaptabilité des applications**, offrant une base solide pour les entreprises engagées dans la transformation numérique et les architectures modernes. En adoptant ces principes, les systèmes peuvent évoluer efficacement tout en restant fidèles aux réalités métier qu’ils doivent servir. 
 
-### References
-[https://en.wikipedia.org/wiki/Domain-driven_design](https://en.wikipedia.org/wiki/Domain-driven_design)
-[https://www.axopen.com/blog/2024/10/comprendre-le-ddd-guide-pour-les-d%C3%A9veloppeurs/#:~:text=Contexte%20D%C3%A9limit%C3%A9%20(Bounded%20Context),ses%20propres%20r%C3%A8gles%20et%20logiques.](https://www.axopen.com/blog/2024/10/comprendre-le-ddd-guide-pour-les-d%C3%A9veloppeurs/#:~:text=Contexte%20D%C3%A9limit%C3%A9%20(Bounded%20Context),ses%20propres%20r%C3%A8gles%20et%20logiques.)
-[https://www.elao.com/glossaire/ddd](https://www.elao.com/glossaire/ddd)
-[https://www.astree-software.fr/expert/blog-tech/value-objects-vo-les-super-heros-de-la-coherence-des-donnees-dans-le-ddd/](https://www.astree-software.fr/expert/blog-tech/value-objects-vo-les-super-heros-de-la-coherence-des-donnees-dans-le-ddd/)
-[https://www.abrahamberg.com/blog/repository-pattern-in-ddd-bridging-the-domain-and-data-models/](https://www.abrahamberg.com/blog/repository-pattern-in-ddd-bridging-the-domain-and-data-models/)
+### Références
+[1- https://en.wikipedia.org/wiki/Domain-driven_design](https://en.wikipedia.org/wiki/Domain-driven_design)
+
+[2- https://www.axopen.com/blog/2024/10/comprendre-le-ddd-guide-pour-les-d%C3%A9veloppeurs/#:~:text=Contexte%20D%C3%A9limit%C3%A9%20(Bounded%20Context),ses%20propres%20r%C3%A8gles%20et%20logiques.](https://www.axopen.com/blog/2024/10/comprendre-le-ddd-guide-pour-les-d%C3%A9veloppeurs/#:~:text=Contexte%20D%C3%A9limit%C3%A9%20(Bounded%20Context),ses%20propres%20r%C3%A8gles%20et%20logiques.)
+
+[3- https://www.elao.com/glossaire/ddd](https://www.elao.com/glossaire/ddd)
+
+[4- https://www.astree-software.fr/expert/blog-tech/value-objects-vo-les-super-heros-de-la-coherence-des-donnees-dans-le-ddd/](https://www.astree-software.fr/expert/blog-tech/value-objects-vo-les-super-heros-de-la-coherence-des-donnees-dans-le-ddd/)
+
+[5- https://www.abrahamberg.com/blog/repository-pattern-in-ddd-bridging-the-domain-and-data-models/](https://www.abrahamberg.com/blog/repository-pattern-in-ddd-bridging-the-domain-and-data-models/)
