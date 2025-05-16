@@ -21,14 +21,17 @@ Domaine Driven Design = conception pilotée par le domaine est une approche de c
 ## 2. Concepts fondamentaux du DDD
 ### a. Domaine
 La sphère d'un métier ou activité pour laquelle on développe l'application
+
 Ex: Fiscalité, cadastre, douane
 
 ### b. Modèle
 Une abstraction qui décrit les concepts sélectionnés d'un domaine. Il capture les éléments essentiels d'un domaine. Il peut prendre plusieurs formes: diagramme UML, wiki...
+
 Ex: le modèle **déclaration Fiscale** représenterait le processus de déclaration
 
 ### c. Contexte délimité(Bounded Context)
 Il correspond à une partie distincte du domaine qui a ses propres règles et logiques. Chaque contexte délimité peut être géré séparément, avec son propre langage ubiquitaire, tout en interagissant avec les autres contextes par des interfaces bien définies. Cette approche permet de réduire la complexité tout en garantissant la cohérence.
+
 Ex: Gestion des Contribuables, Déclaration Fiscale
 
 ### 3. Histoire du DDD
