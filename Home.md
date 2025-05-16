@@ -57,10 +57,16 @@ Ex: - Dossier Fiscal (Regroupe les déclarations effectuées par le contribuable
 #### d. Repository
 Les repositories sont des interfaces qui permettent d'accéder aux agrégats et aux entités de manière abstraite. Ils facilitent la récupération et la persistance des objets du domaine sans exposer les détails techniques de la base de données.
 
+Ex: Repository de Déclarations Fiscales: l'interface DeclarationRepository définit les opérations essentielles
 
-
-
-
+```
+public interface IDéclarationRepository
+{
+    DéclarationFiscale GetById(Guid id);
+    List<DéclarationFiscale> GetByContribuable(Guid contribuableId);
+    void Save(DéclarationFiscale déclaration);
+}
+```
 
 
 
